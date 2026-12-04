@@ -66,7 +66,7 @@
       <p class="kicker"><b>Privacy</b> Policy</p>
       <h1>Your organization stays yours.</h1>
       <p>DevPulse connects to the Azure DevOps organization you choose. It has no developer-operated backend.</p>
-      <p class="meta">Effective date: November 5, 2026 · Previous version: October 21, 2026</p>
+      <p class="meta">Effective date: December 4, 2026 · Previous version: November 5, 2026</p>
     </div>
   </div>
 
@@ -100,18 +100,19 @@
 
       <section id="device" aria-labelledby="device-h">
         <h2 id="device-h">Credentials on your device</h2>
-        <p>Personal access tokens are stored in the Keychain, scoped to one organization. Each connection profile keeps its own token. Microsoft Entra tokens are managed by MSAL's own Keychain cache. Local preferences hold your connection configuration, profiles, selections and filters. The app does not keep pipeline history or task logs as an offline database, and downloaded or exported files are saved only when you choose to save them.</p>
+        <p>Personal access tokens are stored in the Keychain, scoped to one organization. Each connection profile keeps its own token. Microsoft Entra tokens are managed by MSAL's own Keychain cache. Local preferences hold your connection configuration, profiles, selections, filters and any names you give pipeline runs. The app does not keep pipeline history or task logs as an offline database, and downloaded or exported files are saved only when you choose to save them.</p>
         <p><span class="ui">Sign Out</span> removes the active profile's local authentication and restoration state. It does not revoke a personal access token at Microsoft, and it does not sign you out of your web browser. Revoke a token in Azure DevOps when it should no longer be usable. Azure DevOps organization data is managed by that organization's own policies.</p>
       </section>
 
       <section id="widget" aria-labelledby="widget-h">
         <h2 id="widget-h">The widget</h2>
-        <p>Widgets read a bounded display cache in the app's shared container. The cache holds pipeline and run identifiers, display names, status, stage names and timestamps. It contains no credentials and no task log content. It stays available after the app quits, and its age is displayed visibly.</p>
+        <p>Widgets read a bounded display cache in the app's shared container. The cache holds pipeline and run identifiers, display names (including names you give runs), status, stage names and timestamps. It contains no credentials and no task log content. It stays available after the app quits, and its age is displayed visibly.</p>
       </section>
 
       <section id="icloud" aria-labelledby="icloud-h">
         <h2 id="icloud-h">iCloud settings</h2>
-        <p>When iCloud settings are available, selected preferences, scoped pins, Work Items defaults, your organization and project choices, and connection profile display metadata (profile names, organization names and accent colors) use Apple's iCloud key-value storage for your Apple Account. Organization and project identifiers and pin labels are part of these preferences.</p>
+        <p>When iCloud settings are available, selected preferences, scoped pins, Work Items defaults, your organization and project choices, names you give pipeline runs, and connection profile display metadata (profile names, organization names and accent colors) use Apple's iCloud key-value storage for your Apple Account. Organization and project identifiers and pin labels are part of these preferences.</p>
+        <p>Run names are private labels and are never sent to Azure DevOps. The app keeps the 10 most recently named runs. Removing a name removes its text from iCloud. A record of the removal, without the name, remains for 30 days and is then deleted when the app next syncs.</p>
         <p>Credentials, authentication settings, account identifiers, the active profile, the widget cache, loaded API results and editor drafts are not included. Synchronization depends on your Apple Account, your iCloud settings, and Apple's service availability.</p>
         <p>You can manage Apple Account and iCloud settings through the operating system.</p>
       </section>
@@ -128,7 +129,7 @@
 
       <section id="changes" aria-labelledby="changes-h">
         <h2 id="changes-h">Changes</h2>
-        <p>If the product's data practices change, this policy will be updated with a new effective date. The November 5, 2026 version adds connection profiles: each profile keeps its own token on the device, and profile names, organization names and accent colors synchronize through iCloud.</p>
+        <p>If the product's data practices change, this policy will be updated with a new effective date. The December 4, 2026 version adds names you can give pipeline runs: they are stored on your devices, shown in widgets and synchronized through iCloud. The November 5, 2026 version added connection profiles: each profile keeps its own token on the device, and profile names, organization names and accent colors synchronize through iCloud.</p>
       </section>
     </div>
   </div>
