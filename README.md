@@ -79,8 +79,7 @@ simulator verification, not physical-device validation.
 
 ## Availability
 
-DevPulse is available worldwide on the [Mac App Store](https://apps.apple.com/app/id6825093469?mt=12) and, for iPhone and
-iPad, on the [App Store](https://apps.apple.com/app/id6825093469).
+DevPulse is available worldwide on the [App Store](https://apps.apple.com/app/id6825093469) for Mac, iPhone and iPad.
 
 ## Third-party materials
 
