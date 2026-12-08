@@ -25,6 +25,7 @@
 <link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
+<script src="assets/try.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,6 +54,7 @@
       <span>DevPulse</span>
     </a>
     <nav class="site-nav" aria-label="Main navigation">
+      <a class="wide" href="#try">Try it</a>
       <a class="wide" href="#pipelines">Pipelines</a>
       <a class="wide" href="#work-items">Work Items</a>
       <a class="wide" href="#widgets">Widgets</a>
@@ -107,6 +109,24 @@
         </div>
         <div class="console-foot"><span>Illustration with sample data</span><span><span class="ok-t">+</span> succeeded · <span class="run-t">&gt;</span> running · ? not started</span></div>
       </div>
+    </div>
+  </section>
+
+  <section class="try-section" id="try" aria-labelledby="try-h">
+    <div class="wrap">
+      <div class="try-bar">
+        <h2 id="try-h">Try the app, right here.</h2>
+        <p>macOS · interactive preview with sample data</p>
+      </div>
+      <div class="try-app" id="try-app">
+        <div class="fallback">
+          <picture>
+            <source srcset="assets/app-pipelines.webp" type="image/webp">
+            <img src="assets/app-pipelines.jpg" alt="DevPulse on macOS: a pipeline sidebar, a list of recent runs and an execution graph with stage and job cards" width="1280" height="800" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+      <p class="try-caption" id="try-caption" aria-live="polite">Pipelines, work items, widgets and profiles. Nothing here talks to a server.</p>
     </div>
   </section>
 

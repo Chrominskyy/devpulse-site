@@ -12,6 +12,8 @@ Static product site in the style of a pipeline console. Three pages (`index.html
 - Motion: one staggered load sequence in the hero, disabled under `prefers-reduced-motion`.
 - Support and privacy: sticky table of contents beside the prose on wide screens; a `<details>` table of contents on narrow screens. Troubleshooting uses `<details>` items.
 
+- Interactive preview (`#try`, `assets/try.js`, styles at the end of `site.css`): a Mac-window workspace with Pipelines, Work Items, Widgets and Profiles tabs, in the manner of the Mighty Markdown site. All data is fictional and client-side. Pipelines: My Runs filter, private run names, Cards/ASCII, layout, expand/collapse, stage logs. Work Items: filters, search by ID, explicit-save editor with a revision conflict demo. Widgets: up to six pinned runs with cache age. Profiles: switching changes the accent while status colors stay fixed.
+
 ## Content rules
 
 - Describe implemented behavior only. Availability claims match the App Store: the Mac app is released; iOS and iPadOS are not. No price or rating claims.

@@ -29,6 +29,7 @@ python3 scripts/check_site.py
 | `privacy.html` | Privacy policy |
 | `assets/site.css` | All styling, including light/dark, responsive and reduced-motion rules |
 | `assets/site.js` | Cards/ASCII switch on the hero illustration. Every page works without it. |
+| `assets/try.js` | Interactive Mac app preview (`#try`): pipelines and logs, work items editor, widgets, profiles. Sample data only; the screenshot stays when JavaScript is off. |
 | `assets/fonts/` | Self-hosted Bricolage Grotesque and JetBrains Mono (SIL Open Font License) |
 | `assets/*.webp`, `assets/*.jpg` | Product screenshots and widget renders |
 | `assets/og-image.png` | Social preview image (1200×630) |
