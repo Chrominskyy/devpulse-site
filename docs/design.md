@@ -19,7 +19,3 @@ Static product site in the style of a pipeline console. Three pages (`index.html
 - Describe implemented behavior only. Availability claims match the App Store: the Mac app is released; iOS and iPadOS are not. No price or rating claims.
 - Illustrations with sample data are labelled as illustrations. Screenshots are real app captures with fictional data.
 - Privacy content follows the shipping app: profile display metadata synchronizes through iCloud; credentials, authentication settings and account identifiers stay on the device.
-
-## Backup
-
-The previous site is kept under `_old/` with its own assets. Its pages carry `noindex` and a canonical URL under `_old/`. `scripts/check_site.py` verifies the `noindex` tag.
