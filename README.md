@@ -33,9 +33,8 @@ python3 scripts/check_site.py
 | `assets/fonts/` | Self-hosted Bricolage Grotesque and JetBrains Mono (SIL Open Font License) |
 | `assets/*.webp`, `assets/*.jpg` | Product screenshots and widget renders |
 | `assets/og-image.png` | Social preview image (1200×630) |
-| `scripts/check_site.py` | Static checker: metadata, links, anchors, headings, forbidden claims, `_old` noindex |
+| `scripts/check_site.py` | Static checker: metadata, links, anchors, headings, forbidden claims |
 | `docs/design.md` | Design system notes |
-| `_old/` | Backup of the previous site, `noindex` |
 
 Images are served as WebP with a JPEG fallback through `<picture>`. The hero run
 graph and the profile menu are HTML illustrations with sample data, labelled as

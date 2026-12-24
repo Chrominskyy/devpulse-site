@@ -119,18 +119,12 @@ for path, page in pages.items():
         if url.fragment and target in pages:
             assert unquote(url.fragment) in pages[target].ids, f"Missing anchor: {link}"
 
-# The previous site is kept only as a backup and must stay out of search results.
-old_pages = sorted((ROOT / "_old").glob("*.html"))
-for path in old_pages:
-    assert "noindex" in path.read_text(), f"Backup page missing noindex: {path}"
-
-
 OLD_HOST = "chrominskyy.github.io"
 
 
 def check_published_host(root, base):
     """No published file may point at the old github.io project URL."""
-    for path in [*root.glob("*.html"), *(root / "_old").rglob("*.html"), root / "robots.txt", root / "sitemap.xml"]:
+    for path in [*root.glob("*.html"), root / "robots.txt", root / "sitemap.xml"]:
         assert OLD_HOST not in path.read_text(), f"Old host {OLD_HOST} in {path.name}"
 
 
@@ -144,7 +138,7 @@ def check_robots(root, base):
     lines = [line.strip() for line in (root / "robots.txt").read_text().splitlines()]
     assert f"Sitemap: {base}sitemap.xml" in lines, "robots.txt must point to this host's sitemap"
     assert not any(line.lower().startswith("disallow") for line in lines), \
-        "robots.txt must not Disallow: _old pages rely on a readable noindex"
+        "robots.txt must not Disallow any page"
 
 
 def check_local_asset(root, base, url, where):
@@ -208,4 +202,4 @@ def check_structured_data(base, pages):
 
 check_structured_data(BASE_URL, pages)
 
-print(f"Passed (strict): {len(pages)} pages, {len(old_pages)} backup pages, local assets, links, anchors and basic semantics")
+print(f"Passed (strict): {len(pages)} pages, local assets, links, anchors and basic semantics")
